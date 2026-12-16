@@ -2,11 +2,11 @@
  "signatures": [
   {
    "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": "3046022100c62c76e750bbb87b08cc80551afb7371c08758b785ec2e8e1310c99ff8756597022100c9c1e0507f245e37bbfb5366d3e6f52cccbd9ab50a577086b5356c9c75399e0e"
+   "sig": ""
   },
   {
    "keyid": "61f9609d2655b346fcebccd66b509d5828168d5e447110e261f0bcc8553624bc",
-   "sig": "304402207096f2b7adc7d841512b7a4cb0a5f1f8a370d45a3b26b9fb6b0c4f98c35debab022016b8cafc0c7d244fc99350a651e280d595db69ae4ac2bf24d1c3b1db603ad2dc"
+   "sig": ""
   },
   {
    "keyid": "9471fbda95411d10109e467ad526082d15f14a38de54ea2ada9687ab39d8e237",
@@ -20,7 +20,7 @@
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-03-13T01:31:42Z",
+  "expires": "2027-06-16T07:58:13Z",
   "keys": {
    "0374a9e18a20a2103736cb4277e2fdd7f8453642c7d9eaf4ad8aee9cf2d47bb5": {
     "keytype": "ecdsa",
@@ -38,6 +38,14 @@
     "scheme": "ecdsa-sha2-nistp256",
     "x-tuf-on-ci-keyowner": "@kommendorkapten"
    },
+   "63e0a36ef0732a5e9e613732cfccd24ad9e063668aecab261474575c1440d2f7": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE0xyS1f+U4Fb3rTccBbnmyj6NBOC3KxYQ\nDYRbzoDGYxSbIF89oY/X84tgV/n/86wIeCsP1i25qwwX2/P5CMpQXbJOyXaCION5\nF3HgKgW0V608t0EM42uAA2+bOzIwjqyn\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-online-uri": "gcpkms:projects/projectsigstore-staging/locations/global/keyRings/tuf-keyring/cryptoKeys/tuf-key-p384/cryptoKeyVersions/1"
+   },
    "9471fbda95411d10109e467ad526082d15f14a38de54ea2ada9687ab39d8e237": {
     "keytype": "ecdsa",
     "keyval": {
@@ -53,14 +61,6 @@
     },
     "scheme": "ecdsa-sha2-nistp256",
     "x-tuf-on-ci-keyowner": "@jku"
-   },
-   "c3479007e861445ce5dc109d9661ed77b35bbc0e3f161852c46114266fc2daa4": {
-    "keytype": "ecdsa",
-    "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExxmEtmhF5U+i+v/6he4BcSLzCgMx\n/0qSrvDg6bUWwUrkSKS2vDpcJrhGy5fmmhRrGawjPp1ALpC3y1kqFTpXDg==\n-----END PUBLIC KEY-----\n"
-    },
-    "scheme": "ecdsa-sha2-nistp256",
-    "x-tuf-on-ci-online-uri": "gcpkms:projects/projectsigstore-staging/locations/global/keyRings/tuf-keyring/cryptoKeys/tuf-key/cryptoKeyVersions/2"
    }
   },
   "roles": {
@@ -75,7 +75,7 @@
    },
    "snapshot": {
     "keyids": [
-     "c3479007e861445ce5dc109d9661ed77b35bbc0e3f161852c46114266fc2daa4"
+     "63e0a36ef0732a5e9e613732cfccd24ad9e063668aecab261474575c1440d2f7"
     ],
     "threshold": 1,
     "x-tuf-on-ci-expiry-period": 3650,
@@ -92,7 +92,7 @@
    },
    "timestamp": {
     "keyids": [
-     "c3479007e861445ce5dc109d9661ed77b35bbc0e3f161852c46114266fc2daa4"
+     "63e0a36ef0732a5e9e613732cfccd24ad9e063668aecab261474575c1440d2f7"
     ],
     "threshold": 1,
     "x-tuf-on-ci-expiry-period": 7,
@@ -100,7 +100,7 @@
    }
   },
   "spec_version": "1.0",
-  "version": 15,
+  "version": 16,
   "x-tuf-on-ci-expiry-period": 182,
   "x-tuf-on-ci-signing-period": 35
  }
