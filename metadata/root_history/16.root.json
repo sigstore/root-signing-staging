@@ -19,12 +19,16 @@
   {
    "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
    "sig": ""
+  },
+  {
+   "keyid": "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf",
+   "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-06-16T08:04:31Z",
+  "expires": "2027-06-16T10:11:27Z",
   "keys": {
    "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
     "keytype": "ecdsa",
@@ -41,12 +45,21 @@
     },
     "scheme": "ecdsa-sha2-nistp384",
     "x-tuf-on-ci-online-uri": "gcpkms:projects/projectsigstore-staging/locations/global/keyRings/tuf-keyring/cryptoKeys/tuf-key-p384/cryptoKeyVersions/1"
+   },
+   "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEApiT2/FZx1ya8c44+G64i1tK6YszFeHe\ntdIy1ssbXR4UGZYO+30Y01HQvSx4dUFCQC0Psp1UJPqrR4eLJGuJ1gzk+dUC5kV2\nS7vTj6X+nK37/hzpJYwr2o8QXsKHc58z\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@kommendorkapten"
    }
   },
   "roles": {
    "root": {
     "keyids": [
-     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+     "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf"
     ],
     "threshold": 2
    },
@@ -60,7 +73,8 @@
    },
    "targets": {
     "keyids": [
-     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+     "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf"
     ],
     "threshold": 1
    },
