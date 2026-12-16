@@ -1,19 +1,7 @@
 {
  "signatures": [
   {
-   "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": ""
-  },
-  {
-   "keyid": "61f9609d2655b346fcebccd66b509d5828168d5e447110e261f0bcc8553624bc",
-   "sig": "304502206970e5349e935e5f36b93445a786387eef71c1f416b741ff95fe45d4db2abe7e0221009495ce86e526d3f48e102f32e284ea32af9e2cad79da595e7a3655afbb66015f"
-  },
-  {
-   "keyid": "9471fbda95411d10109e467ad526082d15f14a38de54ea2ada9687ab39d8e237",
-   "sig": ""
-  },
-  {
-   "keyid": "0374a9e18a20a2103736cb4277e2fdd7f8453642c7d9eaf4ad8aee9cf2d47bb5",
+   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
    "sig": ""
   }
  ],
@@ -44,7 +32,7 @@
     }
    ]
   },
-  "expires": "2036-11-01T15:59:44Z",
+  "expires": "2036-12-13T08:04:31Z",
   "spec_version": "1.0",
   "targets": {
    "ctfe.pub": {
@@ -163,7 +151,7 @@
     "length": 12722
    }
   },
-  "version": 29,
+  "version": 30,
   "x-tuf-on-ci-expiry-period": 3650,
   "x-tuf-on-ci-signing-period": 365
  }
