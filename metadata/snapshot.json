@@ -1,22 +1,22 @@
 {
  "signatures": [
   {
-   "keyid": "c3479007e861445ce5dc109d9661ed77b35bbc0e3f161852c46114266fc2daa4",
-   "sig": "304402203b8c66307056baafe6f5e67f8ae5fbb835d3110699fcd1f92b1c4b1a70eb01d1022005547147099416a0522e6f67e8ff008fce276ba45ff655a91df2dc080c6709e0"
+   "keyid": "63e0a36ef0732a5e9e613732cfccd24ad9e063668aecab261474575c1440d2f7",
+   "sig": "3066023100d7b5de12aad079bd304f3ca88b5986f6162e0351ee5b194cd9f75e9a6578c05a0ca999c7ff2e71a878802e71d1fae41b023100fe297dd01920fa2ce97e207bdaef79b4f6c067e849cb537265dcaa5eb551c55955759cd1d7ff17735b3fa8eab2384f9e"
   }
  ],
  "signed": {
   "_type": "snapshot",
-  "expires": "2036-11-01T16:56:01Z",
+  "expires": "2036-12-15T11:53:34Z",
   "meta": {
    "registry.npmjs.org.json": {
     "version": 5
    },
    "targets.json": {
-    "version": 29
+    "version": 30
    }
   },
   "spec_version": "1.0",
-  "version": 26
+  "version": 27
  }
 }
