@@ -23,12 +23,16 @@
   {
    "keyid": "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf",
    "sig": ""
+  },
+  {
+   "keyid": "f2977bf2a96c7731b2169841ee4377132eca9bd9574bc317281ee79ca560773a",
+   "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-06-16T10:11:27Z",
+  "expires": "2027-06-18T10:06:20Z",
   "keys": {
    "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
     "keytype": "ecdsa",
@@ -53,13 +57,22 @@
     },
     "scheme": "ecdsa-sha2-nistp384",
     "x-tuf-on-ci-keyowner": "@kommendorkapten"
+   },
+   "f2977bf2a96c7731b2169841ee4377132eca9bd9574bc317281ee79ca560773a": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAECYrWu5Ies08QKEZSPa8mgmNPam0mS4MT\nr+jDUUQ9Vzo7x04Wtp0wzIotswCe+oL3CenT6BZdPs0gHQHlgf6o0kAzM26foFMm\nE5um33MkLNBG+okks0qEMReNBEnx0/Mo\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@joshuagl"
    }
   },
   "roles": {
    "root": {
     "keyids": [
      "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
-     "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf"
+     "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf",
+     "f2977bf2a96c7731b2169841ee4377132eca9bd9574bc317281ee79ca560773a"
     ],
     "threshold": 2
    },
@@ -74,7 +87,8 @@
    "targets": {
     "keyids": [
      "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
-     "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf"
+     "8ece7c6b442eb1a8e8fcc6a79e87f89e1f9a128a8079bb4eaf5d736e3b8ec8bf",
+     "f2977bf2a96c7731b2169841ee4377132eca9bd9574bc317281ee79ca560773a"
     ],
     "threshold": 1
    },
