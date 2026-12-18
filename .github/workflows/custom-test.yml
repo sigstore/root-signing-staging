@@ -198,7 +198,9 @@ jobs:
 
       - name: Build cli from latest release tag, unpack distribution
         run: |
-          git checkout $(git describe --tags --match="v[0-9]*" --abbrev=0 HEAD)
+          # Workaround: Use a main branch commit for now: p384 support has not been release
+          git checkout ce330b4c1187bdadfce95df61e0ee89792187a23
+          # git checkout $(git describe --tags --match="v[0-9]*" --abbrev=0 HEAD)
           ./gradlew :sigstore-cli:build
           tar -xvf sigstore-cli/build/distributions/sigstore-cli-*.tar --strip-components 1
 
